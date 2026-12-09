@@ -27,4 +27,8 @@
 - `.../research/2026-07-prod-migrations.md` — прод-процедура миграций БД.
 - `.../research/2026-08-agreement-universal-blocks.md` — универсальные блоки соглашения между сторонами.
 - `.../research/2026-10-skill-install-multiagent.md` — установка скилла и его триггеров для нескольких агентов.
+- `.../research/2026-11-industry-tags-gamedev-partners.md` — отрасли партнёров геймдев-сообщества для справочника «Отрасль».
+- `.../research/2026-11-product-spec-system.md` — текстовая система описания продукта в нескольких представлениях.
 - `.../research/2026-11-task-resolution-writing.md` — резолюции к IT-задачам, понятные пользователю.
+- `.../research/2026-11-xray-vless-reality-client.md` — настройка и диагностика клиентского подключения Xray VLESS-Reality (Throne, DNS, корпоративный VPN).
+- `.../research/2026-12-gamedev-event-naming.md` — нейминг и бренд-архитектура международного профессионального мероприятия по разработке игр.
