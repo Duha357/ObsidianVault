@@ -20,14 +20,14 @@
 
 - `.../telegram-archive/blacklist.md` — чёрный список Telegram ID по типам переписок.
 - `.../telegram-archive/state.db` — база SQLite с архивом сообщений и служебным состоянием.
+- `.../telegram-archive/folders/` — указатели папок Telegram на архивные переписки.
 - `.../telegram-archive/channels/` — архив каналов.
 - `.../telegram-archive/channels/<id>/info.md` — сведения о канале.
 - `.../telegram-archive/channels/<id>/posts/<yyyy>-<mm>.md` — публикации канала по месяцам.
-- `.../telegram-archive/folders/` — указатели папок Telegram на архивные переписки.
 - `.../telegram-archive/groups/` — архив групп и супергрупп.
 - `.../telegram-archive/groups/<id>/info.md` — сведения о группе.
 - `.../telegram-archive/groups/<id>/messages/<yyyy>-<mm>.md` — сообщения группы по месяцам.
-- `.../telegram-archive/groups/<id>/topics/<id>/` — тема супергруппы: сведения и сообщения по месяцам.
+- `.../telegram-archive/groups/<id>/topics/<id>/<yyyy>-<mm>.md` — тема супергруппы: сведения и сообщения по месяцам.
 - `.../telegram-archive/private-chats/` — архив личных переписок, ботов и избранного.
 - `.../telegram-archive/private-chats/<id>/info.md` — сведения о переписке.
-- `.../telegram-archive/private-chats/<id>/messages/` — сообщения переписки по месяцам.
+- `.../telegram-archive/private-chats/<id>/messages/<yyyy>-<mm>.md` — сообщения переписки по месяцам.
