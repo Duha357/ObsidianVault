@@ -18,15 +18,3 @@ desktop.ini
 
 # Адаптер Claude Code: junctions на .agents, содержимое уже в репозитории
 .claude/
-
-# Рабочая база Telegram и журналы SQLite остаются на этом устройстве.
-/telegram-archive/state.db
-/telegram-archive/state.db-wal
-/telegram-archive/state.db-shm
-/telegram-archive/state.db-journal
-
-# Рабочая база Telegram и журналы SQLite остаются на этом устройстве.
-/telegram-archive/state.db
-/telegram-archive/state.db-wal
-/telegram-archive/state.db-shm
-/telegram-archive/state.db-journal
