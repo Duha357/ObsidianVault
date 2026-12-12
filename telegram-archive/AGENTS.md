@@ -19,7 +19,6 @@
 ## Архитектура
 
 - `.../telegram-archive/blacklist.md` — чёрный список Telegram ID по типам переписок.
-- `.../telegram-archive/state.db` — база SQLite с архивом сообщений и служебным состоянием.
 - `.../telegram-archive/folders/` — указатели папок Telegram на архивные переписки.
 - `.../telegram-archive/channels/` — архив каналов.
 - `.../telegram-archive/channels/<id>/info.md` — сведения о канале.
