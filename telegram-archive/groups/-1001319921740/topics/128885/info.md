@@ -1,7 +1,7 @@
 ---
 generated_by: tg-archive
 id: 128885
-title: "Future is coming"
+title: "The Future is Now"
 ---
 
-# Future is coming
+# The Future is Now
