@@ -2,7 +2,7 @@
 generated_by: tg-archive
 id: 464035995
 kind: "private"
-title: "Анастасия Бондаренко"
+title: "Anastasia Bondarenko"
 ---
 
-# Анастасия Бондаренко
+# Anastasia Bondarenko
