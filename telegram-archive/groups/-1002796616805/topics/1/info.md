@@ -1,7 +1,7 @@
 ---
 generated_by: tg-archive
 id: 1
-title: "General"
+title: "Добро пожаловать"
 ---
 
-# General
+# Добро пожаловать
