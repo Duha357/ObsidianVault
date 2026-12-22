@@ -1,7 +1,7 @@
 ---
 generated_by: tg-archive
 id: 5
-title: "Chat"
+title: "General"
 ---
 
-# Chat
+# General
