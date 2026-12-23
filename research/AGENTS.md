@@ -32,3 +32,4 @@
 - `.../research/2026-11-task-resolution-writing.md` — резолюции к IT-задачам, понятные пользователю.
 - `.../research/2026-11-xray-vless-reality-client.md` — настройка и диагностика клиентского подключения Xray VLESS-Reality (Throne, DNS, корпоративный VPN).
 - `.../research/2026-12-gamedev-event-naming.md` — нейминг и бренд-архитектура международного профессионального мероприятия по разработке игр.
+- `.../research/2026-12-telegram-communication-style.md` — формат общения пользователя по архиву Telegram.
