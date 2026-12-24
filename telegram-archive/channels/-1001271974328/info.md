@@ -2,7 +2,7 @@
 generated_by: tg-archive
 id: -1001271974328
 kind: "channel"
-title: "PRO Game Art"
+title: "PRO Games"
 ---
 
-# PRO Game Art
+# PRO Games
