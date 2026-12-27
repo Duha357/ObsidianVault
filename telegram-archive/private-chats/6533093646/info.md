@@ -2,7 +2,7 @@
 generated_by: tg-archive
 id: 6533093646
 kind: "private"
-title: "Alexandr"
+title: "Александр"
 ---
 
-# Alexandr
+# Александр
