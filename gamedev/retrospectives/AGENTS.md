@@ -29,6 +29,12 @@
 - `.../gamedev/retrospectives/events/2019-11-30-GIC-2019-мероприятие.md` — черновик ретроспективы конференции `GIC 2019`.
 - `.../gamedev/retrospectives/events/2020-06-17-GIC-Talks-1-мероприятие.md` — черновик ретроспективы первого онлайн-митапа `GIC Talks #1`.
 - `.../gamedev/retrospectives/events/2020-09-04-Оргвстреча-по-3D-геймдев-хакатону-мероприятие.md` — черновик ретроспективы оргвстречи по 3D/геймдев-хакатону.
+- `.../gamedev/retrospectives/events/2021-10-08-Гиперказуальные-игры-митап-мероприятие.md` — черновик ретроспективы митапа по гиперказуальным играм.
+- `.../gamedev/retrospectives/events/2021-10-27-Pixel-Incubator-1-поток-мероприятие.md` — черновик ретроспективы 1-го потока обучения `Pixel Incubator`.
+- `.../gamedev/retrospectives/events/2021-11-19-Митап-Pixel-Incubator-мероприятие.md` — черновик ретроспективы ноябрьского митапа `Pixel Incubator`.
+- `.../gamedev/retrospectives/events/2021-12-10-Pixels-Game-Jam-2021-мероприятие.md` — черновик ретроспективы онлайн-джема `Pixels Game Jam 2021`.
+- `.../gamedev/retrospectives/events/2022-07-22-Митап-перед-GCC-2022-мероприятие.md` — черновик ретроспективы летнего митапа перед `GCC 2022`.
+- `.../gamedev/retrospectives/events/2022-09-22-GCC-2022-мероприятие.md` — черновик ретроспективы конференции `Game Construct Conference 2022`.
 - `.../gamedev/retrospectives/events/2023-02-11-Круглый-стол-геймдева-без-стола-мероприятие.md` — черновик ретроспективы митапа перезапуска сообщества.
 - `.../gamedev/retrospectives/events/2023-03-25-Мартовский-митап-GameDevPerm-мероприятие.md` — черновик ретроспективы отменённого мартовского митапа 2023 года.
 - `.../gamedev/retrospectives/events/2023-07-22-Летний-митап-GameDevPerm-мероприятие.md` — черновик ретроспективы летнего митапа 2023 года.
