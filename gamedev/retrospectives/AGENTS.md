@@ -36,6 +36,10 @@
 - `.../gamedev/retrospectives/events/2025-10-27-Хакатон-game-зин-2025-мероприятие.md` — черновик ретроспективы всероссийского хакатона «game.зин 2025».
 - `.../gamedev/retrospectives/events/2025-11-02-Сходка-GDP-мероприятие.md` — черновик ретроспективы ноябрьской сходки `GDP` 2025 года.
 - `.../gamedev/retrospectives/events/2025-12-21-Совет-GDP-мероприятие.md` — черновик ретроспективы первого «Совета GDP» в декабре 2025 года.
+- `.../gamedev/retrospectives/events/2026-03-14-Совет-GDP-мероприятие.md` — черновик ретроспективы мартовского «Совета GDP» 2026 года.
+- `.../gamedev/retrospectives/events/2026-05-30-Майский-Митап-GameDevPerm-мероприятие.md` — черновик ретроспективы «Майского Митапа GameDevPerm» в «Школе 21».
+- `.../gamedev/retrospectives/events/2026-07-18-Совет-GDP-мероприятие.md` — черновик ретроспективы июльского «Совета GDP» 2026 года.
+- `.../gamedev/retrospectives/events/2026-12-05-GameDev-Meetup-мероприятие.md` — черновик ретроспективы совместного митапа `GameDevPerm` и `AI Hub` в Дирекции кампуса.
 - `.../gamedev/retrospectives/events/КамаДев-2025-ретроспектива.md` — разбор и итоги анкетирования.
 - `.../gamedev/retrospectives/events/КамаДев-2026-ретроспектива.md` — разбор в сравнении с прошлым годом.
 - `.../gamedev/retrospectives/calls/` — ретроспективы созвонов.
