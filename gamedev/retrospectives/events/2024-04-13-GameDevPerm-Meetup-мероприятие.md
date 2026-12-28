@@ -46,6 +46,7 @@
 	- Игровая шоукейс-зона — команда Михаила Луканина (два проекта: *Flower Game* и *Karate*) и Никита Крапивин (предрелизный показ игры к релизу 17 апреля).
 - **Материалы и ссылки:**
 	- Регистрация и программа (`Timepad`, «GameDevPerm: Meetup 13.04.2024», организатор `GG Exploit`; в параметрах события ошибочно стояла дата окончания `1 января 2026`): https://gg-exploit.timepad.ru/event/2824738/
+	- Презентация Кирилла Рожкова «Создание игр-головоломок» (`Google Slides`): https://docs.google.com/presentation/d/e/2PACX-1vThyIxVvYANIw36sR7wKODwvcQDqiC5xdhaC6jEe536DMHQpKp0x3Z_3FxFnZ7GS5F8HVuA9zw1cN5i/pub?start=false&loop=false&delayms=3000
 
 [[#Содержание|↑ Назад]]
 
@@ -131,6 +132,5 @@
 
 - `https://disk.yandex.ru/d/dd1X5veFghc4-Q` — фотоальбом фотографа Виталия Веснина от 14.04.2024 (`HTTP 404`, ссылка недействительна).
 - `https://disk.yandex.ru/d/n6nlfQmD8uFVGg` — фотоархив митапа (333 фотографии) из `Мероприятия.md` (требует авторизацию в Яндекс Диске, не просматривался).
-- `https://docs.google.com/presentation/d/e/2PACX-1vThyIxVvYANIw36sR7wKODwvcQDqiC5xdhaC6jEe536DMHQpKp0x3Z_3FxFnZ7GS5F8HVuA9zw1cN5i/pub?start=false&loop=false&delayms=3000` — опубликованная презентация Кирилла Рожкова «Создание игр-головоломок» из `Мероприятия.md` (содержимое слайдов не извлекалось).
 
 [[#Содержание|↑ Назад]]
