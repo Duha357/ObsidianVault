@@ -45,6 +45,7 @@
 	- Игровая шоукейс-зона — команда Михаила Луканина (два проекта: *Flower Game* и *Karate*) и Никита Крапивин (предрелизный показ игры к релизу 17 апреля).
 - **Материалы и ссылки:**
 	- Регистрация и программа (`Timepad`, «GameDevPerm: Meetup 13.04.2024», организатор `GG Exploit`; в параметрах события ошибочно стояла дата окончания `1 января 2026`): https://gg-exploit.timepad.ru/event/2824738/
+	- Единая форма обратной связи по мероприятиям `GameDevPerm` (`Google Forms`, активна, пункт «GameDevPerm: Meetup 13.04.2024»; дублируется в `.../gamedev/Ресурсы-и-ссылки-сообщества.md`): https://docs.google.com/forms/d/e/1FAIpQLScMIns_gZqOPuB7gpjRrLUSZqV2aoVX2SI12ZjcGOt1nJO9Zg/viewform
 	- Презентация Кирилла Рожкова «Создание игр-головоломок» (`Google Slides`): https://docs.google.com/presentation/d/e/2PACX-1vThyIxVvYANIw36sR7wKODwvcQDqiC5xdhaC6jEe536DMHQpKp0x3Z_3FxFnZ7GS5F8HVuA9zw1cN5i/pub?start=false&loop=false&delayms=3000
 	- Фотоархив митапа «GameDevPerm: Meetup | 13.04.2024» на Яндекс Диске (открывается, папка `.JPG`, `333` фотографии по `Мероприятия.md`): https://disk.yandex.ru/d/n6nlfQmD8uFVGg
 	- Первичная ссылка на фотоальбом фотографа Виталия Веснина от 14.04.2024 на Яндекс Диске (на момент проверки недоступна — «Ничего не найдено», `404`; снимки сохранены в основном архиве выше): https://disk.yandex.ru/d/dd1X5veFghc4-Q

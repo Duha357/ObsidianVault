@@ -36,6 +36,7 @@
 - **Охват:** ~20–30 участников (в вечернем отчёте Оскару Ягафарову 22 июля Андрей Семериков указал «пришло человек 20»; в `Мероприятия.md` зафиксирована оценка ~30).
 - **Материалы и ссылки:**
 	- Регистрация и программа (`Timepad`, «GameDevPerm: Митап 22.07.2023»): https://tekhnopark-morion-digital.timepad.ru/event/2498432/
+	- Единая форма обратной связи по мероприятиям `GameDevPerm` (`Google Forms`, активна, пункт «GameDevPerm: Митап 22.07.2023»; дублируется в `.../gamedev/Ресурсы-и-ссылки-сообщества.md`): https://docs.google.com/forms/d/e/1FAIpQLScMIns_gZqOPuB7gpjRrLUSZqV2aoVX2SI12ZjcGOt1nJO9Zg/viewform
 
 [[#Содержание|↑ Назад]]
 

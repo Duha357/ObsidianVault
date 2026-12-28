@@ -42,6 +42,8 @@
 	- В обсуждении и обратной связи участвовали Игорь Рыбкин, Денис Таранов, Кирилл Ошев, Иван Коротков, Анатолий Мелентьев, Семён Скобелкин, Артём Смирнов, Никита Бабуров, Георгий Андрианов, Мария Михайлова, Михаил Климантов, Дмитрий Башкирцев, Александр Сарманов.
 - **Материалы и ссылки:**
 	- Регистрация и программа (`Timepad`): https://tekhnopark-morion-digital.timepad.ru/event/1050039/
+	- Форма обратной связи «GameDevPerm: первые шаги» (`Google Forms`, активна, опубликована `05.09.2019 19:51`, оценка всех `3` докладов и предложения по темам): https://docs.google.com/forms/d/e/1FAIpQLSc4OyQ0XH20rIokJ8WMKdXlpLpCz6fPOByD6xjboaI6hn4o6g/viewform
+	- Стартовый опрос сообщества по сетке мероприятий от `31.08.2019` (`Google Forms`, на момент проверки недоступен — `Page not found`): https://forms.gle/shzi4wp1jEr9hsu17
 	- Презентация Артёма Любутова `Основы монетизации - I.pdf` (`2,6 МБ`, опубликована в `GameDevPerm` `05.09.2019 22:36`): https://t.me/GameDevPerm/790
 	- Итоговый пост технопарка `Morion Digital` в `Instagram` (`09.09.2019`; указано «более 170 разработчиков»): https://www.instagram.com/p/B2MWvf6lOpg/
 	- Стартовая Google-таблица участников сообщества от 31.08.2019 (доступ закрыт владельцем, `Access denied` на момент проверки): https://docs.google.com/spreadsheets/d/1bMxqsPUTKubazo8EKRfN2tOtKrKuClSZ0bhrLJAsmqw/edit#gid=0
