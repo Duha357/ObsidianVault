@@ -48,6 +48,7 @@
 	- Регистрация и программа (`Timepad`, «GameDevPerm: Art 09.12.2023», организатор `GG Exploit`; в параметрах события ошибочно стояла дата окончания `1 января 2026`): https://gg-exploit.timepad.ru/event/2690238/
 	- Презентация Ярослава Новикова «Персонажи в 3D» (`Google Slides`, `14` слайдов): https://docs.google.com/presentation/d/1xum3A1GJNLnFipglXPcNXZ05XN9UjD8ueRryuhjoG6I/edit?usp=sharing
 	- Архив конкурсной работы маскота (`Medved_s_usami.zip`, `Google Drive`): https://drive.google.com/file/d/1rmEGyTM0AvZbvxa3krnkXg4WDx_cyESv/view?usp=drive_link
+	- Запись полной трансляции «GameDevPerm: Art 09.12.23» (`YouTube`, канал `Morion Digital`, доступ по ссылке, 4 ч 21 мин 55 сек, 116 просмотров): https://www.youtube.com/live/0aA4goTEo9Y (отдельные нарезки докладов Ярослава Новикова, Алексея Зырянова и Андрея Булгакова опубликованы на `YouTube`-канале «Не только про игры»: https://youtube.com/@BeyondGamingHub).
 	- Исторические рабочие страницы (недоступны на момент проверки, могли быть удалены, закрыты или перенесены): подробности митапа в `Notion` (`This page couldn't be found`) — https://sneaky-smile-7ff.notion.site/9-a62fee55ddf841d7bd10b817ec7ac397?pvs=4; условия конкурса маскота в `Notion` (`This page couldn't be found`) — https://sneaky-smile-7ff.notion.site/6a35d835a6ee445984a904966a362e7e?pvs=4; первый черновик программы в `Notion` (требует авторизации) — https://www.notion.so/f52c806450a442078a3d2ff6bfcec507?pvs=4; стартовая `Google`-форма регистрации от 24.10.2023 (`Page not found`) — https://docs.google.com/forms/d/e/1FAIpQLSejyelxRTBTZTrO4H6lYqMYm3Gh6KQaFW1Ek2ZvKkPHDlz4qA/viewform?usp=sf_link.
 
 [[#Содержание|↑ Назад]]
@@ -173,6 +174,5 @@
 *(Временный раздел черновика по исключению `.../gamedev/retrospectives/AGENTS.md`; подлежит удалению после ручного разбора пользователем.)*
 
 - `https://disk.yandex.ru/d/AfZ1r6-lp9z7Tw` — фотоархив (370 фотографий) на Яндекс Диске (требует авторизацию).
-- `https://youtube.com/live/0aA4goTEo9Y?feature=share` — видеозапись трансляции на `YouTube` (метаданные и содержание не извлечены автоматически).
 
 [[#Содержание|↑ Назад]]
